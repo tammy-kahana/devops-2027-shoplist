@@ -5,7 +5,7 @@ WORKDIR /app
 #מביא את קובץ התלויות
 COPY requirements.txt .
 #מתקין את התלויות מהקובץ
-RUN pip install --no-cache-dir -r requirements.txt
+RUN pip install --no-cache-dir --trusted-host pypi.org --trusted-host files.pythonhosted.org -r requirements.txt
 #מביא את הקוד
 COPY app.py .
 #אומרת לאיזה פורט השרת מאזין
